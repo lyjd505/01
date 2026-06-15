@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>荆州狼牙训练基地军事夏令营 - 2026暑期招生</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <!-- 滚动通知条 -->
+    <div class="announcement-bar">
+        <div class="announcement-inner">
+            <span class="scroll-item"><i class="fa fa-clock-o"></i> 2026年7月5日正式开营！距离开营还有 <span class="countdown-inline" id="countdownInline">--</span></span>
+            <span class="scroll-item"><i class="fa fa-fire"></i> 2026暑期狼牙军事夏令营火热报名中！名额有限，先到先得！</span>
+            <span class="scroll-item"><i class="fa fa-gift"></i> 限时三重礼：①预交300抵800 ②送游泳课程+防溺水教育 ③免费专车接送</span>
+        </div>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <i class="fa fa-shield"></i>
+                <span>荆州狼牙训练基地</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#base">基地介绍</a></li>
+                <li><a href="#gallery">基地环境</a></li>
+                <li><a href="#students">学员风采</a></li>
+                <li><a href="#courses">课程安排</a></li>
+                <li><a href="#pricing">价格优惠</a></li>
+                <li><a href="#safety">安全保障</a></li>
+                <li><a href="#faq">常见问题</a></li>
+                <li><a href="#reviews">家长评价</a></li>
+                <li><a href="#register">立即报名</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <a href="tel:07168417789" class="nav-phone">
+                <i class="fa fa-phone"></i>
+                <span>0716-8417789</span>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 首屏Banner - 保留基地照片背景 -->
+    <header class="hero">
+        <div class="hero-bg" style="background-image: url('images/56de867209d414806d85fadd130efebc.jpg')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <!-- 实时时钟 -->
+            <div class="live-clock" id="liveClock">
+                <div class="clock-time" id="clockTime">--:--:--</div>
+                <div class="clock-date" id="clockDate">----年--月--日 星期-</div>
+            </div>
+
+            <!-- 倒计时 -->
+            <div class="countdown-box" id="countdownBox">
+                <div class="countdown-label">距离开营倒计时</div>
+                <div class="countdown-main" id="countdownMain">-- 天 -- 时 -- 分 -- 秒</div>
+                <div class="countdown-date">2026年7月5日 正式开营</div>
+            </div>
+
+            <div class="hero-badge">
+                <i class="fa fa-star"></i>
+                2026年暑期军事夏令营火热招生
+            </div>
+            <h1>狼牙勇士特训营</h1>
+            <p class="hero-subtitle">
+                湖北省国防教育基地 · 专业退役军人教官<br>
+                7天 / 14天 / 21天 / 28天 军事夏令营
+            </p>
+            <div class="hero-buttons">
+                <a href="#register" class="btn btn-primary">
+                    <i class="fa fa-edit"></i>立即报名
+                </a>
+                <a href="#courses" class="btn btn-secondary">
+                    <i class="fa fa-list"></i>查看课程
+                </a>
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-num">10+</span>
+                    <span class="stat-label">年办学经验</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">60000+</span>
+                    <span class="stat-label">培训人次</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">100%</span>
+                    <span class="stat-label">退役军人教官</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">0</span>
+                    <span class="stat-label">安全事故</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 基地介绍 -->
+    <section class="section section-white" id="base">
+        <div class="container">
+            <h2 class="section-title">基地介绍</h2>
+            <p class="section-subtitle">荆州市唯一专业军事培训基地</p>
+
+            <div class="card-grid">
+                <div class="card">
+                    <h3 class="card-title">
+                        <i class="fa fa-map-marker"></i>
+                        狼牙训练基地
+                    </h3>
+                    <p class="card-text">
+                        2015年11月创立，位于荆州区城南高新园花园新村，占地约60000平方米。
+                        集全民国防教育、军事夏令营、研学旅行、团队拓展为一体的综合性实践教育基地。
+                    </p>
+                    <p class="card-text">
+                        教官队伍全部由退役军人组成，最少服役5年，最长达16年。
+                        经过严格的政治审查、军事训练和专业技能培训考核，整体素质过硬。
+                    </p>
+                    <div class="feature-tags">
+                        <span class="tag"><i class="fa fa-shield"></i>安全保障</span>
+                        <span class="tag"><i class="fa fa-user"></i>退役军人教官</span>
+                        <span class="tag"><i class="fa fa-building"></i>千人接待能力</span>
+                        <span class="tag"><i class="fa fa-graduation-cap"></i>省市级教育基地</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">
+                        <i class="fa fa-trophy"></i>
+                        官方荣誉认证
+                    </h3>
+                    <div class="honor-grid">
+                        <div class="honor-item">
+                            <i class="fa fa-medal"></i>
+                            <strong>湖北省国防教育基地</strong>
+                            <span>省委宣传部授牌</span>
+                        </div>
+                        <div class="honor-item">
+                            <i class="fa fa-heartbeat"></i>
+                            <strong>防震减灾科普教育基地</strong>
+                            <span>省地震局认证</span>
+                        </div>
+                        <div class="honor-item">
+                            <i class="fa fa-flag"></i>
+                            <strong>荆州市爱国主义教育基地</strong>
+                            <span>市委宣传部</span>
+                        </div>
+                        <div class="honor-item">
+                            <i class="fa fa-hands-helping"></i>
+                            <strong>荆州市双拥教育基地</strong>
+                            <span>双拥办授牌</span>
+                        </div>
+                        <div class="honor-item">
+                            <i class="fa fa-hiking"></i>
+                            <strong>第一批研学旅行营地</strong>
+                            <span>市教育局</span>
+                        </div>
+                        <div class="honor-item">
+                            <i class="fa fa-star"></i>
+                            <strong>十佳军创企业</strong>
+                            <span>2022年度</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 基地环境 -->
+    <section class="section section-cream" id="gallery">
+        <div class="container">
+            <h2 class="section-title">基地环境</h2>
+            <p class="section-subtitle">完善的训练和生活设施，可同时接纳1000人活动食宿</p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/0b3c798077a35567b4b796d243d5f4cb.jpg" alt="应急科普教育体验馆" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4><i class="fa fa-vr-cardboard"></i> 应急科普教育体验馆</h4>
+                        <p>VR体验、消防安全、自然灾害模拟</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/1e1e1fa54359ee5c190a60ec1273f882.jpg" alt="多功能食堂" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4><i class="fa fa-utensils"></i> 千人食堂</h4>
+                        <p>可同时容纳千人就餐，营养配餐</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/5f2aaca10e6b0f4eadf0ddff57e9c5fc.jpg" alt="军营宿舍" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4><i class="fa fa-bed"></i> 军营式住宿</h4>
+                        <p>整洁舒适，空调热水一应俱全</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/338a7966e0eeffef32f93015fa0f6db2.jpg" alt="国防教育展厅" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4><i class="fa fa-shield"></i> 国防教育展厅</h4>
+                        <p>武器装备展示、国防知识普及</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/cab7a7c285d4db7df383891772249ea7.jpg" alt="红色教育基地" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4><i class="fa fa-star"></i> 红色教育基地</h4>
+                        <p>传承红色基因，弘扬国防精神</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/daf9c96f41da9395ef1944bb74a2eb64.jpg" alt="舒适住宿" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4><i class="fa fa-home"></i> 舒适营房</h4>
+                        <p>空调热水，独立卫浴，安全舒适</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/e6ba624e1d3cbef95891e3867f4b9eb2.jpg" alt="多功能会议厅" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4><i class="fa fa-chalkboard-teacher"></i> 多功能会议厅</h4>
+                        <p>多媒体设备，可接洽千人会议</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/e7fb299ee66f4d1ad58eb8cf827c26c9.jpg" alt="学员就餐" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4><i class="fa fa-drumstick-bite"></i> 营养餐饮</h4>
+                        <p>专业配餐，荤素搭配，营养均衡</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/56de867209d414806d85fadd130efebc.jpg" alt="训练场地" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4><i class="fa fa-running"></i> 标准训练场</h4>
+                        <p>400米障碍场地、标准操场</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学员风采 - 纯CSS数据展示 -->
+    <section class="section section-white" id="students">
+        <div class="container">
+            <h2 class="section-title">学员风采</h2>
+            <p class="section-subtitle">用数据见证成长，用荣誉激励前行</p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fa fa-users"></i>
+                    <span class="stat-number">60000+</span>
+                    <span class="stat-desc">累计培训学员人次</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fa fa-calendar-check-o"></i>
+                    <span class="stat-number">10年</span>
+                    <span class="stat-desc">专注军事素质教育</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fa fa-shield-alt"></i>
+                    <span class="stat-number">0</span>
+                    <span class="stat-desc">安全事故记录</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fa fa-user-shield"></i>
+                    <span class="stat-number">100%</span>
+                    <span class="stat-desc">退役军人教官</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fa fa-thumbs-up"></i>
+                    <span class="stat-number">95%</span>
+                    <span class="stat-desc">家长好评满意度</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fa fa-redo"></i>
+                    <span class="stat-number">28%</span>
+                    <span class="stat-desc">老营员复购率</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fa fa-award"></i>
+                    <span class="stat-number">6项</span>
+                    <span class="stat-desc">官方荣誉资质</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fa fa-building"></i>
+                    <span class="stat-number">1000人</span>
+                    <span class="stat-desc">同时接待能力</span>
+                </div>
+            </div>
+
+            <div class="achievement-showcase">
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fa fa-certificate"></i></div>
+                    <h4>结营荣誉</h4>
+                    <p>每位学员结业授予荣誉证书、勋章及成长档案，记录蜕变历程</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fa fa-medal"></i></div>
+                    <h4>优秀学员</h4>
+                    <p>评选优秀学员、标兵、进步之星，颁发专属奖牌与奖品</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fa fa-handshake-o"></i></div>
+                    <h4>战友情谊</h4>
+                    <p>同吃同住同训练，结下深厚战友情，建立终身受益的人际网络</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fa fa-heart"></i></div>
+                    <h4>感恩成长</h4>
+                    <p>感恩教育课程让孩子学会珍惜、懂得感恩，写给父母的一封信</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程安排 -->
+    <section class="section section-red" id="courses">
+        <div class="container">
+            <h2 class="section-title light">课程安排</h2>
+            <p class="section-subtitle light">四大营期，满足不同成长需求</p>
+
+            <div class="camp-tabs">
+                <button class="camp-tab active" data-camp="7day">7天营</button>
+                <button class="camp-tab" data-camp="14day">14天营</button>
+                <button class="camp-tab" data-camp="21day">21天营</button>
+                <button class="camp-tab" data-camp="28day">28天营</button>
+            </div>
+
+            <div class="timeline" id="timeline">
+                <!-- 内容由JS动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 价格表 -->
+    <section class="section section-cream" id="pricing">
+        <div class="container">
+            <h2 class="section-title">价格优惠</h2>
+            <p class="section-subtitle">透明定价，超值体验，助力孩子成长</p>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <span class="pricing-tag">入门体验</span>
+                        <h3>7天勇士营</h3>
+                        <div class="pricing-original">
+                            <span class="original-price">原价 ¥2,680</span>
+                            <span class="save-badge">立省500</span>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">2,180</span>
+                            <span class="unit">/人</span>
+                        </div>
+                        <div class="pricing-note"><i class="fa fa-tag"></i> 预交300抵800，军人子女再减300</div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fa fa-check"></i> 迷彩作战服2套 <span class="price-tag">价值198元</span></li>
+                            <li><i class="fa fa-check"></i> 全程食宿+保险 <span class="price-tag">价值1200元</span></li>
+                            <li><i class="fa fa-check"></i> 基础军事训练 <span class="price-tag">价值600元</span></li>
+                            <li><i class="fa fa-check"></i> 国防教育体验 <span class="price-tag">价值300元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">游泳课程（防溺水教学）</strong> <span class="price-tag new">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> 急救自救技能训练 <span class="price-tag">价值300元</span></li>
+                            <li><i class="fa fa-check"></i> 习惯养成课程 <span class="price-tag">价值200元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">初中体考基础训练</strong> <span class="price-tag">价值300元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">学生作业辅导</strong> <span class="price-tag">价值200元</span></li>
+                            <li><i class="fa fa-check"></i> 结营证书+勋章 <span class="price-tag">价值98元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">专车接送</strong> <span class="price-tag free">免费</span></li>
+                        </ul>
+                        <div class="pricing-total">套餐总价值 <span>¥3,896</span>，现仅需 <strong>¥2,180</strong></div>
+                    </div>
+                    <a href="#register" class="pricing-btn">立即报名</a>
+                </div>
+
+                <div class="pricing-card popular">
+                    <div class="popular-badge">最受欢迎</div>
+                    <div class="pricing-header">
+                        <span class="pricing-tag">成长蜕变</span>
+                        <h3>14天成长营</h3>
+                        <div class="pricing-original">
+                            <span class="original-price">原价 ¥4,680</span>
+                            <span class="save-badge">立省500</span>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">4,180</span>
+                            <span class="unit">/人</span>
+                        </div>
+                        <div class="pricing-note"><i class="fa fa-tag"></i> 预交300抵800，军人子女再减300</div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fa fa-check"></i> 迷彩作战服2套+体能服 <span class="price-tag">价值298元</span></li>
+                            <li><i class="fa fa-check"></i> 全程食宿+保险 <span class="price-tag">价值2400元</span></li>
+                            <li><i class="fa fa-check"></i> 军体拳完整教学 <span class="price-tag">价值800元</span></li>
+                            <li><i class="fa fa-check"></i> 野外生存+团队拓展 <span class="price-tag">价值600元</span></li>
+                            <li><i class="fa fa-check"></i> 真人CS+射击体验 <span class="price-tag">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">游泳课程（防溺水教学）</strong> <span class="price-tag new">价值800元</span></li>
+                            <li><i class="fa fa-check"></i> 演讲与口才训练 <span class="price-tag">价值400元</span></li>
+                            <li><i class="fa fa-check"></i> 时间管理课程 <span class="price-tag">价值300元</span></li>
+                            <li><i class="fa fa-check"></i> 急救包扎技能 <span class="price-tag">价值300元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">初中体考专项训练</strong> <span class="price-tag">价值400元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">学生作业辅导</strong> <span class="price-tag">价值300元</span></li>
+                            <li><i class="fa fa-check"></i> 感恩教育+篝火晚会 <span class="price-tag">价值300元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">专车接送</strong> <span class="price-tag free">免费</span></li>
+                        </ul>
+                        <div class="pricing-total">套餐总价值 <span>¥7,398</span>，现仅需 <strong>¥4,180</strong></div>
+                    </div>
+                    <a href="#register" class="pricing-btn">立即报名</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <span class="pricing-tag">深度历练</span>
+                        <h3>21天蜕变营</h3>
+                        <div class="pricing-original">
+                            <span class="original-price">原价 ¥5,680</span>
+                            <span class="save-badge">立省500</span>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">5,180</span>
+                            <span class="unit">/人</span>
+                        </div>
+                        <div class="pricing-note"><i class="fa fa-tag"></i> 预交300抵800，军人子女再减300</div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fa fa-check"></i> 全套迷彩装备+水壶 <span class="price-tag">价值398元</span></li>
+                            <li><i class="fa fa-check"></i> 全程食宿+保险 <span class="price-tag">价值3600元</span></li>
+                            <li><i class="fa fa-check"></i> 三阶段系统训练 <span class="price-tag">价值1200元</span></li>
+                            <li><i class="fa fa-check"></i> 野外拉练+徒步 <span class="price-tag">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> 心理辅导+情绪管理 <span class="price-tag">价值400元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">游泳课程（防溺水教学）</strong> <span class="price-tag new">价值1000元</span></li>
+                            <li><i class="fa fa-check"></i> 定向越野技能 <span class="price-tag">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> 野外炊事体验 <span class="price-tag">价值400元</span></li>
+                            <li><i class="fa fa-check"></i> 团队领导力训练 <span class="price-tag">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> 演讲与辩论课程 <span class="price-tag">价值400元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">初中体考系统训练</strong> <span class="price-tag">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">学生作业辅导</strong> <span class="price-tag">价值400元</span></li>
+                            <li><i class="fa fa-check"></i> 成长档案+荣誉授衔 <span class="price-tag">价值198元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">专车接送</strong> <span class="price-tag free">免费</span></li>
+                        </ul>
+                        <div class="pricing-total">套餐总价值 <span>¥9,996</span>，现仅需 <strong>¥5,180</strong></div>
+                    </div>
+                    <a href="#register" class="pricing-btn">立即报名</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <span class="pricing-tag">精英特训</span>
+                        <h3>28天精英营</h3>
+                        <div class="pricing-original">
+                            <span class="original-price">原价 ¥6,880</span>
+                            <span class="save-badge">立省500</span>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="currency">¥</span>
+                            <span class="amount">6,380</span>
+                            <span class="unit">/人</span>
+                        </div>
+                        <div class="pricing-note"><i class="fa fa-tag"></i> 预交300抵800，军人子女再减300</div>
+                    </div>
+                    <div class="pricing-body">
+                        <ul>
+                            <li><i class="fa fa-check"></i> 全套迷彩装备+背包 <span class="price-tag">价值498元</span></li>
+                            <li><i class="fa fa-check"></i> 全程食宿+高额保险 <span class="price-tag">价值4800元</span></li>
+                            <li><i class="fa fa-check"></i> 四阶段全方位蜕变 <span class="price-tag">价值1500元</span></li>
+                            <li><i class="fa fa-check"></i> 战术综合演练 <span class="price-tag">价值800元</span></li>
+                            <li><i class="fa fa-check"></i> 领导力+抗挫折训练 <span class="price-tag">价值600元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">游泳课程（防溺水教学）</strong> <span class="price-tag new">价值1200元</span></li>
+                            <li><i class="fa fa-check"></i> 野外生存全技能 <span class="price-tag">价值800元</span></li>
+                            <li><i class="fa fa-check"></i> 公开演讲与辩论 <span class="price-tag">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> 体能突破特训 <span class="price-tag">价值600元</span></li>
+                            <li><i class="fa fa-check"></i> 急救与战场救护 <span class="price-tag">价值400元</span></li>
+                            <li><i class="fa fa-check"></i> 定向越野+野外拉练 <span class="price-tag">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> 团队高阶领导力 <span class="price-tag">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">初中体考精英训练</strong> <span class="price-tag">价值600元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">学生作业辅导</strong> <span class="price-tag">价值500元</span></li>
+                            <li><i class="fa fa-check"></i> 精英证书+定制纪念品 <span class="price-tag">价值298元</span></li>
+                            <li><i class="fa fa-check"></i> <strong class="highlight-item">专车接送</strong> <span class="price-tag free">免费</span></li>
+                        </ul>
+                        <div class="pricing-total">套餐总价值 <span>¥14,096</span>，现仅需 <strong>¥6,380</strong></div>
+                    </div>
+                    <a href="#register" class="pricing-btn">立即报名</a>
+                </div>
+            </div>
+
+            <div class="discount-banner">
+                <div class="discount-item">
+                    <i class="fa fa-tag"></i>
+                    <div>
+                        <strong>预交优惠</strong>
+                        <span>现在预交300元押金，可抵扣800元报名学费</span>
+                    </div>
+                </div>
+                <div class="discount-item">
+                    <i class="fa fa-star"></i>
+                    <div>
+                        <strong>军人专属</strong>
+                        <span>现役或退役军人直系子女，报名直减300元</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 安全保障 -->
+    <section class="section section-white" id="safety">
+        <div class="container">
+            <h2 class="section-title">安全保障</h2>
+            <p class="section-subtitle">六大安全体系，全方位守护每一位学员</p>
+
+            <div class="safety-grid">
+                <div class="safety-card">
+                    <div class="safety-icon">
+                        <i class="fa fa-lock"></i>
+                    </div>
+                    <h4>24小时封闭管理</h4>
+                    <p>营地实行全封闭军事化管理，配备门禁系统与24小时巡逻人员，监控全覆盖，严禁学员擅自离营。</p>
+                </div>
+                <div class="safety-card">
+                    <div class="safety-icon">
+                        <i class="fa fa-user-md"></i>
+                    </div>
+                    <h4>专业医护保障</h4>
+                    <p>营地配备专职医护人员与急救室，储备常用药品和急救设备，与就近医院建立应急联动绿色通道。</p>
+                </div>
+                <div class="safety-card">
+                    <div class="safety-icon">
+                        <i class="fa fa-shield"></i>
+                    </div>
+                    <h4>高额保险覆盖</h4>
+                    <p>为每位学员购买足额专项意外险与医疗险，保险期限覆盖整个营期，让家长无后顾之忧。</p>
+                </div>
+                <div class="safety-card">
+                    <div class="safety-icon">
+                        <i class="fa fa-users"></i>
+                    </div>
+                    <h4>教官同吃同住</h4>
+                    <p>教官与生活老师全程同吃同住同训练，10:1配比，实时关注学员身心状态，夜间专人值守查寝。</p>
+                </div>
+                <div class="safety-card">
+                    <div class="safety-icon">
+                        <i class="fa fa-line-chart"></i>
+                    </div>
+                    <h4>科学训练体系</h4>
+                    <p>根据学员年龄与体能分龄设计训练内容，循序渐进，严禁超负荷训练，保持夏季训练0中暑记录。</p>
+                </div>
+                <div class="safety-card">
+                    <div class="safety-icon">
+                        <i class="fa fa-list-alt"></i>
+                    </div>
+                    <h4>完善应急预案</h4>
+                    <p>制定涵盖中暑、受伤、恶劣天气等场景的完善应急预案，定期开展应急演练，确保万无一失。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常见问题FAQ -->
+    <section class="section section-cream" id="faq">
+        <div class="container">
+            <h2 class="section-title">常见问题</h2>
+            <p class="section-subtitle">解答家长最关心的疑问，让您放心选择</p>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>几岁的孩子可以参加军事夏令营？</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>狼牙军事夏令营面向7-16岁青少年招生。我们会根据学员年龄进行分班管理：7-10岁为少年班，以趣味军事体验和习惯养成为主；11-13岁为成长班，增加体能与技能训练；14-16岁为精英班，强化意志与领导力训练。所有训练内容均按年龄分层设计，确保安全与效果。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>女孩子参加安全吗？怎么管理？</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>完全安全。我们实行男女分开管理：宿舍男女分区，配备女生活老师全程陪寝；训练时男女分队，女教官负责女生队列；浴室和卫生间完全分开。往年有大量女生参加，她们都适应得很好，很多家长反馈孩子回去后更自信、更独立了。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>训练强度大吗？孩子会不会受不了？</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>我们的训练遵循"循序渐进"原则，不是"吃苦受虐"式军训。每日训练时长根据年龄控制在4-6小时，穿插休息与趣味活动。训练前必有热身，训练中教官随时观察学员状态，出现不适立即停止并护理。11年办学经验，保持夏季训练0中暑记录。请家长如实告知孩子身体状况，我们会针对性调整。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>孩子挑食、不会自理怎么办？</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>营地餐饮由专业营养师配餐，两荤两素一汤，每日水果，营养均衡。针对挑食的孩子，生活老师会耐心引导，鼓励均衡饮食，不强迫。针对自理能力弱的学员，专人指导整理内务、洗漱穿衣等。女孩由女老师协助扎头发。请提前告知过敏史和饮食禁忌，我们会提供定制化服务。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>住宿条件怎么样？有空调热水吗？</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>住宿为标准军营式宿舍，干净整洁。每间宿舍8-10人，配备空调、热水、独立卫浴，被褥床单齐全。男女宿舍分开管理，每间宿舍有教官或生活老师陪寝。24小时供应热水和饮用水，每日消毒清洁，确保卫生安全。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>怎么了解孩子在营地的情况？</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>我们每日会通过家长微信群发送学员训练、就餐、就寝的照片和视频，让家长实时了解孩子动态。生活老师每日记录学员饮食、睡眠情况，定期汇报。如有特殊情况，第一时间联系家长。您也可以随时拨打咨询电话了解孩子状况。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>费用包含哪些？有没有二次收费？</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>费用包含：营期期间全部食宿、迷彩服装、训练课程、保险、证书、活动道具等。无二次收费、无隐形消费。学员往返营地的交通费需自理。如学员在营期间因自身原因产生医药费，需家长承担。报名时请确认费用明细，开具收据。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>如果临时取消报名，能退款吗？</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>开营前7天申请取消，可全额退还定金和学费。开营前3-7天取消，退还70%费用。开营前3天内取消，可保留名额改期或转让给其他学员，不予以退款。如因不可抗力（如疫情）导致无法开营，无条件全额退款。具体以报名时签署的协议为准。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 家长评价 -->
+    <section class="section section-white" id="reviews">
+        <div class="container">
+            <h2 class="section-title">家长评价</h2>
+            <p class="section-subtitle">真实反馈，见证每一位学员的蜕变</p>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"孩子以前天天抱着手机，回来后自己整理了房间，还主动帮我们洗碗。这个夏令营太值了！"</p>
+                    <div class="review-author">— 刘女士（7天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"艾教官特别负责，每天晚上都会发照片到群里，让我们看到孩子在做什么。很放心。"</p>
+                    <div class="review-author">— 张先生（14天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"我家闺女第一次参加，本来还担心，结果结营时哭着不肯走，说明年还要来。真的很感动。"</p>
+                    <div class="review-author">— 王女士（7天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"训练强度适中，不是那种体罚式的军训。孩子说教官很幽默，训练时虽然累但很开心。"</p>
+                    <div class="review-author">— 李先生（21天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"食堂的饭菜比家里还好，孩子回家还夸营地的红烧肉好吃。住宿费也包含，很划算。"</p>
+                    <div class="review-author">— 陈女士（14天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"作为退役军人家庭，看到这里的教官都是真正的退役军人，很有亲切感。孩子也交到很多好朋友。"</p>
+                    <div class="review-author">— 赵军人家属（28天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"孩子以前胆子小，不敢跟陌生人说话。回来后主动跟邻居打招呼，敢上台表演了。变化太大了！"</p>
+                    <div class="review-author">— 周女士（7天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"营地宿舍有空调和热水，卫生条件很好。生活老师每天查房好几次，把孩子照顾得很周到。"</p>
+                    <div class="review-author">— 吴女士（14天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"赠送了两套迷彩服，质量很不错。孩子回来后还天天穿着，说要保留着做纪念。"</p>
+                    <div class="review-author">— 郑先生（21天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"课程安排很丰富，有射击体验、真人CS、感恩教育。孩子每天都过得很充实。"</p>
+                    <div class="review-author">— 孙女士（14天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"最惊喜的是感恩教育，孩子回来后给我们写了一封信，说谢谢爸爸妈妈。看得我眼泪都下来了。"</p>
+                    <div class="review-author">— 马女士（7天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"价格比其他夏令营便宜不少，但质量一点不差。我们已经推荐给三个同事家的孩子了。"</p>
+                    <div class="review-author">— 胡先生（28天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"孩子以前起床要叫三遍，现在六点半自己爬起来，说要保持军人的作息习惯。太欣慰了。"</p>
+                    <div class="review-author">— 何女士（7天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"王教官很有耐心，我家孩子体能差，王教官专门给他调整了训练内容，没有强迫。感谢！"</p>
+                    <div class="review-author">— 黄先生（14天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"营地有VR体验、消防安全演练，孩子学到了很多课本上没有的知识。实用性强。"</p>
+                    <div class="review-author">— 刘女士（21天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"从武汉专门开车过来的，到基地后一看，环境比想象的好太多了。照片没有实景漂亮。"</p>
+                    <div class="review-author">— 周先生（7天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"28天营虽然时间长，但孩子回来后的自律性完全不一样了。学习成绩也提高了，专注力强了。"</p>
+                    <div class="review-author">— 钱女士（28天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"每天都能看到孩子在群里发的照片和视频，训练、吃饭、睡觉都有记录。家长很安心。"</p>
+                    <div class="review-author">— 冯先生（14天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"结营仪式很有仪式感，有授旗、颁奖、合影。孩子拿到了结业证书，特别自豪。"</p>
+                    <div class="review-author">— 董女士（7天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"两个孩子一起报名的，送到了一个连队。回来后说感情更好了，懂得了互相帮助。"</p>
+                    <div class="review-author">— 曹先生（14天营家长，2个孩子）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"夏令营送的学员手册很有意义，记录了每天的训练内容和心得。孩子保存得很好。"</p>
+                    <div class="review-author">— 丁女士（21天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"之前担心疫情安全，后来发现营地管理很严格，入营要测体温，消毒做得也很到位。"</p>
+                    <div class="review-author">— 许先生（14天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"孩子回来学会了叠豆腐块被子，还教妹妹叠。军人作风确实能改变孩子。"</p>
+                    <div class="review-author">— 杨女士（7天营家长）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"我们是老营员了，去年7天，今年14天。每年都会成长，明年打算挑战21天！"</p>
+                    <div class="review-author">— 肖女士（14天营家长，复购）</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                    <p class="review-text">"在荆州的家长真幸福，家门口就有这么好的军事夏令营。不用跑武汉、长沙了。"</p>
+                    <div class="review-author">— 唐先生（7天营家长）</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 立即报名 -->
+    <section class="section section-green" id="register">
+        <div class="container">
+            <h2 class="section-title light">立即报名</h2>
+            <p class="section-subtitle light">名额有限，给孩子一个不一样的暑假</p>
+
+            <div class="form-card">
+                <form id="registerForm" action="https://wj.qq.com/s2/27015754/8a6d/" method="GET" target="_blank">
+                    <div class="marketing-box">
+                        <div class="marketing-item">
+                            <i class="fa fa-fire"></i>
+                            <div>
+                                <strong>限时优惠</strong>
+                                <span>预交300元抵800元，军人子女直减300</span>
+                            </div>
+                        </div>
+                        <div class="marketing-item">
+                            <i class="fa fa-clock-o"></i>
+                            <div>
+                                <strong>名额告急</strong>
+                                <span>每期仅收100人，先报先得，满员即止</span>
+                            </div>
+                        </div>
+                        <div class="marketing-item">
+                            <i class="fa fa-gift"></i>
+                            <div>
+                                <strong>报名即送</strong>
+                                <span>迷彩作战服2套 + 游泳课程 + 学员手册 + 结营证书</span>
+                            </div>
+                        </div>
+                        <div class="marketing-item">
+                            <i class="fa fa-car"></i>
+                            <div>
+                                <strong>专车接送</strong>
+                                <span>荆州市区免费专车接送，家长省心省力</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fa fa-paper-plane"></i>
+                        立即报名
+                    </button>
+                </form>
+                <div class="form-tip">
+                    <i class="fa fa-info-circle"></i>
+                    点击提交后将跳转至腾讯问卷填写报名信息，也可直接拨打 <a href="tel:15572166019">155-7216-6019</a> 报名
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <h2 class="section-title light">联系我们</h2>
+            <p class="section-subtitle light">欢迎预约实地参观基地，点击地址可直接导航</p>
+
+            <div class="contact-grid">
+                <a href="tel:07168417789" class="contact-item">
+                    <i class="fa fa-phone"></i>
+                    <strong>0716-8417789</strong>
+                    <span>固定电话（座机）</span>
+                </a>
+                <a href="tel:15572166019" class="contact-item">
+                    <i class="fa fa-mobile"></i>
+                    <strong>155-7216-6019</strong>
+                    <span>艾教官</span>
+                </a>
+                <a href="tel:15272394080" class="contact-item">
+                    <i class="fa fa-mobile"></i>
+                    <strong>152-7239-4080</strong>
+                    <span>王教官</span>
+                </a>
+                <a href="tel:18272208705" class="contact-item">
+                    <i class="fa fa-mobile"></i>
+                    <strong>182-7220-8705</strong>
+                    <span>周教官</span>
+                </a>
+                <a href="tel:17683736739" class="contact-item">
+                    <i class="fa fa-mobile"></i>
+                    <strong>176-8373-6739</strong>
+                    <span>禹教官</span>
+                </a>
+                <a href="https://uri.amap.com/navigation?to=112.198,30.328,狼牙训练基地&mode=car&policy=1" target="_blank" class="contact-item">
+                    <i class="fa fa-map-marker"></i>
+                    <strong>荆州市荆州区</strong>
+                    <span>城南高新园花园新村</span>
+                </a>
+            </div>
+
+            <div class="official-link">
+                <a href="http://www.langyaxunlianjidi.com" target="_blank" class="official-btn">
+                    <i class="fa fa-globe"></i>
+                    <div class="official-text">
+                        <strong>访问狼牙基地官网</strong>
+                        <span>www.langyaxunlianjidi.com</span>
+                    </div>
+                    <i class="fa fa-external-link"></i>
+                </a>
+            </div>
+
+            <div class="map-section">
+                <a href="https://uri.amap.com/navigation?to=112.198,30.328,狼牙训练基地&mode=car&policy=1" 
+                   target="_blank" class="map-btn">
+                    <i class="fa fa-map-marker"></i>
+                    <div class="map-text">
+                        <strong>点击导航到基地</strong>
+                        <span>荆州市荆州区城南高新园花园新村</span>
+                    </div>
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                <p class="map-tip">
+                    <i class="fa fa-info-circle"></i>
+                    支持高德地图、百度地图、腾讯地图导航
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>荆州狼牙训练基地 版权所有 | 湖北省国防教育基地</p>
+            <p>
+                咨询电话：<a href="tel:15572166019">155-7216-6019</a>
+                | 官网：<a href="http://www.langyaxunlianjidi.com" target="_blank">www.langyaxunlianjidi.com</a>
+                | <a href="https://v.douyin.com/iMzomzkvHOQ/" target="_blank" class="footer-douyin" style="background:none;border:none;padding:0;cursor:pointer;font-family:inherit;font-size:inherit;text-decoration:none;"><svg class="douyin-icon" viewBox="0 0 24 24" fill="currentColor" style="width:1rem;height:1rem;vertical-align:middle;margin-right:4px;"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.88-2.89 2.89 2.89 0 0 1 2.88-2.88 2.8 2.8 0 0 1 .74.1V9.4a6.05 6.05 0 0 0-.74-.05A6.22 6.22 0 0 0 3.23 15.6a6.22 6.22 0 0 0 6.22 6.22 6.22 6.22 0 0 0 6.22-6.22V9.04a7.64 7.64 0 0 0 4.4 1.4V7.16a4.6 4.6 0 0 1-.48-.47z"/></svg>关注抖音：荆州狼牙训练基地</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- 分享栏 -->
+    <div class="share-bar" id="shareBar">
+        <button class="share-btn" id="shareWechat" title="分享到微信">
+            <i class="fa fa-weixin"></i>
+            <span>微信</span>
+        </button>
+    </div>
+
+    <!-- 浮动按钮 -->
+    <a href="tel:15572166019" class="float-btn" title="立即拨打">
+        <i class="fa fa-phone"></i>
+    </a>
+
+    <!-- 抖音浮动按钮 -->
+    <a href="https://v.douyin.com/iMzomzkvHOQ/" target="_blank" class="float-douyin" id="floatDouyin" title="打开抖音主页">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.88-2.89 2.89 2.89 0 0 1 2.88-2.88 2.8 2.8 0 0 1 .74.1V9.4a6.05 6.05 0 0 0-.74-.05A6.22 6.22 0 0 0 3.23 15.6a6.22 6.22 0 0 0 6.22 6.22 6.22 6.22 0 0 0 6.22-6.22V9.04a7.64 7.64 0 0 0 4.4 1.4V7.16a4.6 4.6 0 0 1-.48-.47z"/></svg>
+    </a>
+
+    <!-- 音乐播放器 -->
+    <div class="music-player" id="musicPlayer">
+        <div class="music-panel" id="musicPanel">
+            <div class="music-header">
+                <span class="music-title"><i class="fa fa-music"></i> 军歌播放</span>
+                <button class="music-close" id="musicClose" title="关闭"><i class="fa fa-times"></i></button>
+            </div>
+            <div class="music-info" id="musicInfo">
+                <span class="music-song-name" id="musicSongName">准备播放</span>
+                <span class="music-status" id="musicStatus">点击播放按钮开始</span>
+            </div>
+            <div class="music-progress-wrap">
+                <div class="music-progress-bar" id="musicProgressBar">
+                    <div class="music-progress-fill" id="musicProgressFill"></div>
+                </div>
+            </div>
+            <div class="music-controls">
+                <button class="music-btn" id="musicPrev" title="上一首"><i class="fa fa-step-backward"></i></button>
+                <button class="music-btn music-play" id="musicPlay" title="播放/暂停"><i class="fa fa-play" id="musicPlayIcon"></i></button>
+                <button class="music-btn" id="musicNext" title="下一首"><i class="fa fa-step-forward"></i></button>
+            </div>
+            <div class="music-volume">
+                <i class="fa fa-volume-up" id="musicVolumeIcon"></i>
+                <input type="range" id="musicVolume" min="0" max="100" value="50">
+            </div>
+            <div class="music-list" id="musicList"></div>
+        </div>
+        <button class="music-toggle" id="musicToggle" title="音乐播放器">
+            <i class="fa fa-music" id="musicToggleIcon"></i>
+            <span class="music-wave" id="musicWave"></span>
+        </button>
+    </div>
+    <audio id="musicAudio" preload="metadata"></audio>
+
+    <!-- 返回顶部 -->
+    <button class="back-to-top" id="backToTop" title="返回顶部">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- 提示框 -->
+    <div class="toast" id="toast"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
